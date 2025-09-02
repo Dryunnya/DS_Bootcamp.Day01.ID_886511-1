@@ -31,7 +31,7 @@ if __name__ == "__main__":
         f(sys.argv[1])
     else:
         # pass
-        exit()
+        sys.exit(0)
 
     # 2 вариант сразу можно через ранер
     # lines = sys.stdin.readlines()
