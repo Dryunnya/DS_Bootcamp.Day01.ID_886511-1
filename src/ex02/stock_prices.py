@@ -29,10 +29,10 @@ def f(company):
 if __name__ == "__main__":
     # 1 вариант через консольный ввод
     if len(sys.argv) == 2:
-        f(sys.argv[1].capitalize())
+        f(sys.argv[1].lower().capitalize())
     else:
         # pass
-        exit()
+        sys.exit(0)
 
     # 2 вариант сразу можно через ранер
     # lines = sys.stdin.readlines()
